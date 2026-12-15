@@ -1,0 +1,18 @@
+{
+  "name": "dfine_n",
+  "family": "detr",
+  "runner": "onnxruntime",
+  "input_size": 640,
+  "labels": {"0": "person", "14": "bird"},
+  "threshold": 0.35,
+  "license": "Apache-2.0",
+  "source": "Peterande/D-FINE dfine_n_coco.pth (dfinev1.0), exported at c09540b",
+  "must_find_in": "1x1",
+  "export": {
+    "repo": "https://github.com/Peterande/D-FINE.git",
+    "commit": "c09540b2475cc6eff45b1e1322bbb28eea19bb26",
+    "weights_url": "https://github.com/Peterande/storage/releases/download/dfinev1.0/dfine_n_coco.pth",
+    "config": "configs/dfine/dfine_hgnetv2_n_coco.yml",
+    "script": "tools/deployment/export_onnx.py"
+  }
+}

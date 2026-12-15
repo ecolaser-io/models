@@ -1,0 +1,12 @@
+{
+  "name": "yolox_s",
+  "family": "yolox",
+  "runner": "opencv",
+  "input_size": 640,
+  "labels": {"0": "person", "14": "bird"},
+  "threshold": 0.35,
+  "license": "Apache-2.0",
+  "source": "Megvii-BaseDetection/YOLOX release 0.1.1rc0",
+  "must_find_in": "4x3",
+  "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx"
+}
