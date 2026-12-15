@@ -13,8 +13,10 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# onnxruntime matches the build the units run (ecolaser's
+# rel/overlays/etc/vision_runtime.json): scores shift between versions.
 PACKAGES = ["torch", "torchvision", "onnx", "onnxscript", "pyyaml", "tensorboard",
-            "faster-coco-eval", "scipy", "onnxruntime", "opencv-python-headless"]
+            "faster-coco-eval", "scipy", "onnxruntime==1.32.0", "opencv-python-headless"]
 
 
 def export(recipe, out_dir, python="python3.14"):
